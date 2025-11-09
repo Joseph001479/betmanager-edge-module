@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "userId": 2,
+    "planType": "pro",
+    "status": "active",
+    "startDate": "2024-02-01T10:00:00Z",
+    "endDate": "2024-03-01T10:00:00Z",
+    "paymentProvider": "stripe",
+    "externalSubscriptionId": "sub_1234567890"
+  },
+  {
+    "Id": 2,
+    "userId": 3,
+    "planType": "pro", 
+    "status": "active",
+    "startDate": "2024-01-01T10:00:00Z",
+    "endDate": "2024-04-01T10:00:00Z",
+    "paymentProvider": "stripe",
+    "externalSubscriptionId": "sub_0987654321"
+  }
+]

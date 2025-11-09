@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "userId": 1,
+    "title": "Welcome to BetManager Pro!",
+    "message": "Start tracking your bets and improve your betting strategy with our professional tools.",
+    "type": "info",
+    "read": false,
+    "createdAt": "2024-03-15T10:00:00Z"
+  },
+  {
+    "Id": 2,
+    "userId": 1,
+    "title": "Upgrade to PRO",
+    "message": "Unlock advanced analytics, export features, and professional insights with our PRO plan.",
+    "type": "promo",
+    "read": false,
+    "createdAt": "2024-03-14T15:30:00Z"
+  },
+  {
+    "Id": 3,
+    "userId": 1,
+    "title": "Bankroll Alert",
+    "message": "Your recent losses exceed 20% of your bankroll. Consider reviewing your betting strategy.",
+    "type": "warning",
+    "read": true,
+    "createdAt": "2024-03-13T09:15:00Z"
+  }
+]

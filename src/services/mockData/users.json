@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "email": "demo@betmanager.com",
+    "displayName": "Demo User",
+    "plan": "free",
+    "subscriptionStatus": null,
+    "createdAt": "2024-01-15T10:00:00Z",
+    "theme": "dark"
+  },
+  {
+    "Id": 2,
+    "email": "pro@betmanager.com", 
+    "displayName": "Pro User",
+    "plan": "pro",
+    "subscriptionStatus": "active",
+    "createdAt": "2024-02-01T10:00:00Z",
+    "theme": "dark"
+  },
+  {
+    "Id": 3,
+    "email": "admin@betmanager.com",
+    "displayName": "Admin User", 
+    "plan": "pro",
+    "subscriptionStatus": "active",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "theme": "dark"
+  }
+]
